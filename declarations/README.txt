@@ -1,8 +1,8 @@
 SARA availability wording
 
-CURRENT_STATUS.txt describes the public GitHub candidate source release and the confirmed MIT licence. It states that a persistent archive DOI is pending. The full source commit is recorded in the release assets after the source commit is created.
+CURRENT_STATUS.txt gives the public GitHub release, the corresponding archived source commit, the verified Zenodo version DOI and the applicable licence.
 
-AFTER_PUBLICATION_TEMPLATE.txt remains a template until the published version DOI and its archived files are verified. Do not present a reserved DOI or an inaccessible draft as a public archive. Update the manuscript's Availability of data and materials subsection only with the status actually established.
+AFTER_PUBLICATION_TEMPLATE.txt is the template distributed with the October release. Use CURRENT_STATUS.txt for the completed citation.
 
 The archive creator was provided as 徐嘉璐 (Jialu Xu), without an ORCID. Do not infer institutional affiliations, funding, competing interests, ethics/consent applicability, author contributions or other declarations from this software metadata.
 

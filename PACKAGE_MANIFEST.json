@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "prepared_date": "2026-10-29",
   "package_version": "1.0.0-rc2",
-  "coverage": "all distributed payload files; JSON manifest and MANIFEST.sha256 excluded to avoid self-reference",
+  "coverage": "current checkout payload files; JSON manifest and MANIFEST.sha256 are excluded to avoid self-reference. For the frozen release manifest, use tag v1.0.0-rc2.",
   "file_count": 384,
-  "total_payload_bytes": 7211411,
+  "total_payload_bytes": 7211116,
   "files": [
     {
       "path": ".gitignore",
@@ -13,13 +13,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 1460,
-      "sha256": "394546c85fc6b53ea74871d27ccb3c93988ca6858e1c4c044e0883dab85dc5e3"
+      "bytes": 1463,
+      "sha256": "5bfc35741a07a00c014985d04fb49b11b6d5f1bc063779934040ae7febfc87a1"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 589,
-      "sha256": "4f182d04fc7c4edadc116d48e209bf362a8d8be407466009741f69676607db4a"
+      "bytes": 620,
+      "sha256": "4f3fe382d5a8c0b55a89eb280116cc3e4cbf752add10d6c90dbb028cd2f0dda0"
     },
     {
       "path": "code/download_raw_data.py",
@@ -43,13 +43,13 @@
     },
     {
       "path": "declarations/CURRENT_STATUS.txt",
-      "bytes": 1229,
-      "sha256": "56a4ef36ef8ac5201f6e06e47b167388487311a915501eb5b1d10a2325ff8ae8"
+      "bytes": 1323,
+      "sha256": "53ed8e0892234cdf5149082f9c7a34911aa6acc6d43d4ebcffd7059891cbf506"
     },
     {
       "path": "declarations/README.txt",
-      "bytes": 933,
-      "sha256": "fc80c3f5bb480e45db9dfdeff57e863617d70cbaebfcba4cb199dfd707862104"
+      "bytes": 667,
+      "sha256": "69776e01caa18fe765dd8c3a8a2bce3b51faa2f668c6f675f4a797eb9c976336"
     },
     {
       "path": "docs/DOWNLOAD_CATALOG.md",
@@ -73,13 +73,13 @@
     },
     {
       "path": "docs/RELEASE_HISTORY.md",
-      "bytes": 627,
-      "sha256": "8d560782a49260f4dc46409cf2cbc20b0cf49e8a0101308350408f587fae4b5c"
+      "bytes": 921,
+      "sha256": "c6d0b9c4dba85ff0b517cb1f36f31f54edc1bfe3c1962968d2140ac8b01ea6f1"
     },
     {
       "path": "docs/RELEASE_NEXT_STEPS.md",
-      "bytes": 1359,
-      "sha256": "f5b67e9e3b180975a383130a2b139ba91e8a9728994b44d76377558e4b457ec7"
+      "bytes": 955,
+      "sha256": "c70e072c59d8986f109dae220a6a087dd473f923ac5e5f5e3ab8072db12cc4b3"
     },
     {
       "path": "docs/REPRODUCING.md",
@@ -1768,18 +1768,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 7094,
-      "sha256": "8670fa20e9dcad3d685a69893fe8e3f34764f198151aeb1d39dcf8348fb51c48"
+      "bytes": 6820,
+      "sha256": "ec4c029090090f2a95cd4edb3af70f30f57d9b3cc52ecf628a0a029d280428d8"
     },
     {
       "path": "README_中文说明.txt",
-      "bytes": 1317,
-      "sha256": "06f904ef3758f46c29c4a8d33b2f4d4e32e7c31d34f6b34d3e74645d86690d99"
+      "bytes": 1315,
+      "sha256": "ab2fddb875b899a3e70a22c8fd035b622e6f4699db8668d84f19ef2cfb2ae5e1"
     },
     {
       "path": "release_metadata.json",
-      "bytes": 1221,
-      "sha256": "df846d72791c0a2254b70ae814a41d318a2a51b883c13c60da361a0cba0afb6a"
+      "bytes": 1450,
+      "sha256": "807417846b957507d378899c7c6d59b35b947c52bc7bff2519b0f7fb3679916a"
     },
     {
       "path": "sara_revision_20261018/audit/clinvar_raw_audit.json",
@@ -1926,5 +1926,6 @@
       "bytes": 380,
       "sha256": "1f3976a40aa8894f85f3fc5a770d795857a0c9bf0c4ea63b53569fbce76a7380"
     }
-  ]
+  ],
+  "documentation_updated": "2026-12-10"
 }

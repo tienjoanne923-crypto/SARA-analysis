@@ -14,7 +14,7 @@
   ],
   "original_code_license": "MIT",
   "github_repository": "https://github.com/tienjoanne923-crypto/SARA-analysis",
-  "published_version_doi": null,
+  "published_version_doi": "10.5281/zenodo.23789183",
   "publicly_released": true,
   "scope": "original analysis source, frozen settings, preprocessing scripts, hash/provenance metadata; no raw/processed data, weights or prediction arrays",
   "independent_full_reproduction_completed": false,
@@ -23,8 +23,12 @@
   "github_release": "https://github.com/tienjoanne923-crypto/SARA-analysis/releases/tag/v1.0.0-rc2",
   "is_prerelease": true,
   "revision_lookup": "git rev-parse refs/tags/v1.0.0-rc2^{commit}",
-  "required_before_persistent_archive": [
-    "Connect Zenodo/figshare account",
-    "Archive the verified release and obtain a published version DOI"
-  ]
+  "required_before_persistent_archive": [],
+  "archived_source_commit": "1890b78e9e8870d44947d2e4ca458955ed6ad8e5",
+  "zenodo_record": "https://zenodo.org/records/23789183",
+  "archived_file": {
+    "name": "SARA_analysis_package_v1.0.0-rc2_20261029.zip",
+    "bytes": 1961877,
+    "sha256": "4b9b15cdb14fc8f410c449c8c59e869d3ba1f1bb15110aa61aee6cdec70b8837"
+  }
 }

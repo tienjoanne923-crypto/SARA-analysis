@@ -2,7 +2,7 @@
 
 This source package accompanies the October 18 SARA scientific manuscript and the October 28 English revision prepared for **BioData Mining**. It contains the original SARA V8.1 implementation, its earlier preprocessing dependencies, frozen settings and development selections, provenance metadata, and input SHA-256 records. It excludes the October 21/22 extensions and P1 experiments. Experimental results have not been changed.
 
-**Status on October 29, 2026:** public source release candidate `v1.0.0-rc2` at [https://github.com/tienjoanne923-crypto/SARA-analysis](https://github.com/tienjoanne923-crypto/SARA-analysis). The archive creator is **Jialu Xu (徐嘉璐)**. Author-owned original code is licensed under **MIT**; third-party resources retain their own terms. A persistent archive DOI has not yet been assigned. This is a code/configuration/provenance package, not a release of raw databases, processed tables, fitted weights or saved prediction arrays. A complete raw-to-results reproduction has not been performed for this package.
+**Software archive.** Zenodo archives [SARA `v1.0.0-rc2`](https://doi.org/10.5281/zenodo.23789183), prepared by **Jialu Xu (徐嘉璐)**. The MIT licence covers author-owned original code. Third-party resources retain their own terms. Reproducing the numerical analyses requires the external data and fitted outputs described below.
 
 ## Start here
 
@@ -64,8 +64,10 @@ The research source includes historical authoring and exploratory modules for pr
 
 Retain the manuscript's assigned-group definition, cross-role equivalence limitation, development-based selection, post hoc sensitivity status and database dependence. This archive adds no experiments or evidence of clinical applicability. Historical directory digests based on paths/size/mtime are not content hashes; use the new SHA-256 lists instead.
 
-The MIT licence covers author-owned original code and associated original documentation. Third-party data, pretrained models and incorporated third-party material retain their original terms. See `LICENSE`, `COPYRIGHT_AND_LICENSING.md` and `provenance/DATA_SOURCES.md`. `CITATION.cff` supplies the confirmed software creator and version; `.zenodo.json` prepares corresponding archive metadata. Neither file asserts a DOI.
+See `LICENSE`, `COPYRIGHT_AND_LICENSING.md` and `provenance/DATA_SOURCES.md` for the applicable terms. GitHub's “Cite this repository” action uses `CITATION.cff` for the software citation.
 
 ## Repository and DOI
 
-The candidate release is [v1.0.0-rc2](https://github.com/tienjoanne923-crypto/SARA-analysis/releases/tag/v1.0.0-rc2). Resolve its exact source revision with `git rev-parse refs/tags/v1.0.0-rc2^{commit}`, or inspect the commit linked from the release. Release assets include the prepared analysis ZIP, availability wording and SHA-256 checksums. The release record identifies the full source commit and payload identity. A persistent archive DOI remains pending. `declarations/CURRENT_STATUS.txt` describes GitHub access; `declarations/AFTER_PUBLICATION_TEMPLATE.txt` remains a template until a **published version DOI** is verified. No DOI badge or example identifier is presented as real.
+The [GitHub release](https://github.com/tienjoanne923-crypto/SARA-analysis/releases/tag/v1.0.0-rc2) and [Zenodo record](https://doi.org/10.5281/zenodo.23789183) distribute `SARA_analysis_package_v1.0.0-rc2_20261029.zip` (1,961,877 bytes, SHA-256 `4b9b15cdb14fc8f410c449c8c59e869d3ba1f1bb15110aa61aee6cdec70b8837`). The tag `v1.0.0-rc2` resolves to source commit `1890b78e9e8870d44947d2e4ca458955ed6ad8e5`. Use the tagged source or the archived ZIP to reproduce the October snapshot. The manifests on the default branch verify the current checkout, including the later DOI documentation.
+
+The manuscript's Additional file 1 contains supplementary methods and results. Additional file 2 provides the first-revision analysis scripts and machine-readable results, including checks of label coverage, historical evidence and method comparisons. These two files accompany the manuscript separately from the October software archive.

@@ -6,6 +6,7 @@ authors:
   - family-names: "Xu"
     given-names: "Jialu"
 version: "1.0.0-rc2"
+doi: "10.5281/zenodo.23789183"
 date-released: "2026-10-29"
 license: MIT
 repository-code: "https://github.com/tienjoanne923-crypto/SARA-analysis"

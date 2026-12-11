@@ -6,6 +6,6 @@ SARA 分析包与 GitHub 候选版本说明
 
 先运行 python scripts/verify_package.py 和 python scripts/check_python_sources.py。完整步骤见 README.md、docs/REPRODUCING.md、environment/README.md。核验包内文件与输入哈希不等于完整重训通过。
 
-当前公开候选版本为 v1.0.0-rc2，仓库为 https://github.com/tienjoanne923-crypto/SARA-analysis。存档作者为徐嘉璐（Jialu Xu），原创代码采用MIT许可证。DOI尚未取得。Declarations分成“GitHub当前状态文本”和“取得持久DOI后使用的替换模板”；不得把待填模板当成已经取得DOI的声明。
+公开版本 v1.0.0-rc2 的源码提交为 1890b78e9e8870d44947d2e4ca458955ed6ad8e5，存档作者为徐嘉璐（Jialu Xu），原创代码采用 MIT 许可证。该版本的 Zenodo DOI 为 https://doi.org/10.5281/zenodo.23789183 。论文的补充文件 1 提供方法与结果，补充文件 2 提供一轮返修分析脚本和机器可读结果。
 
 已有缺口保留：历史CTD完整原始转储缺失；V8分段SapBERT原始缓存缺失，可按固定模型重建并记录新哈希；seed42依赖开发阶段预测。没有用最新下载代替冻结数据，也没有把重新开发选参称为独立复现。
